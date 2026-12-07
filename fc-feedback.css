@@ -69,6 +69,13 @@
 #fb-gform button:hover,#fb-gform button:focus-visible{background:#fff;color:#000}
 #fb-gerr{margin:0}
 
+/* mangler der et produkt? (nederste højre hjørne) */
+#fb-mgl{display:flex;flex-direction:column;gap:6px;min-height:0;border:1px solid var(--line);padding:10px}
+#fb-mgl label{color:#fff;font-weight:800}
+#fb-mgl textarea{flex:1;min-height:0;width:100%;resize:none;background:#000;color:#fff;border:1px solid var(--line);border-radius:0;padding:8px 10px;font:400 13px/1.4 "Archivo","Helvetica Neue",Arial,sans-serif}
+#fb-mgl textarea:focus{outline:none;border-color:#fff}
+@media (min-width:600px){#fb-mgl{grid-column:-2/-1;grid-row:-2/-1}}
+
 /* telefon */
 @media (max-width:599px){
  body{padding-bottom:calc(52px + env(safe-area-inset-bottom,0px))}
@@ -80,6 +87,8 @@
  .cap .ct{padding-right:0}
  #fb-bar{height:calc(48px + env(safe-area-inset-bottom,0px));gap:10px}
  #fb-bar button{height:34px}
+ #fb-mgl{grid-column:1/-1}
+ #fb-mgl textarea{min-height:110px;font-size:16px}
  #fb-bar .who-l,#fb-cnt,#fb-allb,#fb-msg{display:none}
  #fb-all{display:block;margin:8px var(--gutr) 16px var(--gut);padding:16px 0 0;border-top:1px solid var(--line)}
  #fb-all .hd button{display:none}

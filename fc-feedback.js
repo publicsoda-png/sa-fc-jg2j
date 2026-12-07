@@ -6,7 +6,7 @@ if (!API || !FC) return;
 const P = FC.P;
 const PFX = {ludvig: 'L', yousif: 'Y', test: 'T'};
 const NAVN = {ludvig: 'Ludvig', yousif: 'Yousif', test: 'TEST'};
-const SAMLET = '__samlet', STATUS = '__status';
+const SAMLET = '__samlet', STATUS = '__status', MANGLER = '__mangler';
 const MAXN = 3500;
 
 const ls = {
@@ -139,6 +139,7 @@ function render(skipNoteId) {
   const c = $('fb-cnt'); if (c) c.textContent = count() + '/' + nP + ' besvaret';
   const w = $('fb-whon'); if (w) w.textContent = RO ? 'Frederik' : WHO ? whoName() : '';
   const sa = $('fb-allt'); if (sa && skipNoteId !== SAMLET && document.activeElement !== sa) sa.value = get(SAMLET).note || '';
+  const mg = $('fb-mglt'); if (mg && skipNoteId !== MANGLER && document.activeElement !== mg) mg.value = get(MANGLER).note || '';
   const ab = $('fb-allb'); if (ab) ab.classList.toggle('on', !!get(SAMLET).note);
   const done = get(STATUS).valg === 'ja', db = $('fb-done'), msg = $('fb-msg');
   if (db) { db.textContent = done ? 'Fortryd færdig' : 'Færdig'; db.classList.toggle('dn', done); }
@@ -186,6 +187,10 @@ function buildChrome() {
   const who = RO ? '' : `<div id="fb-who" role="dialog" aria-modal="true" aria-labelledby="fb-who-h" hidden>${wm}<h2 id="fb-who-h">Hvem svarer?</h2><div class="bs"><button type="button" data-w="ludvig">Ludvig</button><button type="button" data-w="yousif">Yousif</button><button type="button" data-w="gaest">Gæst</button></div><form id="fb-gform" hidden novalidate><label class="lab mut" for="fb-gnavn">Dit navn</label><div class="gr"><input id="fb-gnavn" type="text" maxlength="40" autocomplete="name" required><button type="submit">Fortsæt</button></div><p class="lab" id="fb-gerr" hidden>Skriv dit navn</p></form><p class="mut">Dine svar gemmes automatisk og kan ændres senere.</p></div>`;
   $('app').insertAdjacentHTML('afterend', all + bar + who);
   if (RO) return;
+  $('app').insertAdjacentHTML('beforeend', `<section id="fb-mgl" aria-label="Mangler der et produkt?"><label class="lab" for="fb-mglt">Mangler der et produkt?</label><textarea id="fb-mglt" data-fid="${MANGLER}" maxlength="${MAXN}" placeholder="Skriv det her — gemmes automatisk"></textarea></section>`);
+  const mt = $('fb-mglt');
+  mt.addEventListener('input', () => set(MANGLER, 'note', mt.value));
+  mt.addEventListener('change', flush); mt.addEventListener('blur', flush);
   const sk = $('fb-skift'); if (sk) sk.onclick = () => showWho(true);
   $('fb-allb').onclick = () => {
     const a = $('fb-all');
