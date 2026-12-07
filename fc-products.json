@@ -112,5 +112,26 @@
   "pid": "booklet-1",
   "navn": "COMBO BOOKLET",
   "farve": ""
+ },
+ {
+  "n": "20",
+  "pid": "tee-maskot-1",
+  "navn": "PIGGY BACK TEE",
+  "farve": "hvid",
+  "forslag": "Frederik"
+ },
+ {
+  "n": "21",
+  "pid": "hoodie-1312-1",
+  "navn": "1312 HOODIE",
+  "farve": "sort",
+  "forslag": "Frederik"
+ },
+ {
+  "n": "22",
+  "pid": "tee-maskot-2",
+  "navn": "PIGGY BACK TEE",
+  "farve": "sort",
+  "forslag": "Frederik"
  }
 ]

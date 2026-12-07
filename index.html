@@ -1,4 +1,4 @@
-<!doctype html><html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="data:,"><style>html{color-scheme:light}body{margin:0;font:14px system-ui}img{max-width:100%}[hidden]{display:none!important}</style><link rel="stylesheet" href="fc-feedback.css?v=1ed6f069"></head><body>
+<!doctype html><html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="data:,"><style>html{color-scheme:light}body{margin:0;font:14px system-ui}img{max-width:100%}[hidden]{display:none!important}</style><link rel="stylesheet" href="fc-feedback.css?v=84f46b2c"></head><body>
 <title>final collection</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,9 +32,9 @@ img{display:block}
 
 /* kontaktark */
 .app{display:grid;gap:var(--g);grid-template-columns:repeat(2,minmax(0,1fr));padding:max(var(--g),env(safe-area-inset-top,0px)) var(--gutr) max(var(--g),env(safe-area-inset-bottom,0px)) var(--gut)}
-@media (min-width:600px){.app{height:100vh;height:100svh;min-height:480px;overflow:clip;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr))}}
-@media (min-width:900px){.app{grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr))}}
-@media (min-width:900px) and (min-aspect-ratio:5/2){.app{grid-template-columns:repeat(10,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}}
+@media (min-width:600px){.app{height:100vh;height:100svh;min-height:480px;overflow:clip;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(6,minmax(0,1fr))}}
+@media (min-width:900px){.app{grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr))}}
+@media (min-width:900px) and (min-aspect-ratio:5/2){.app{grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}}
 .bc{container-type:size;display:flex;flex-direction:column;justify-content:space-between;min-height:0;padding:2px 0 8px}
 .bc .bt,.bc .bb{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 12px}
 .bc h1{margin:0}
@@ -52,6 +52,7 @@ img{display:block}
   height:min(calc(var(--fit)*100cqh/var(--bh)),calc(var(--fit)*100cqw/(var(--bw)*var(--ar))));
   transform:translate(calc(var(--cx)*-100%),calc(var(--cy)*-100%));transition:scale .6s var(--ease)}
 .badge{position:absolute;top:8px;left:8px;z-index:2;background:#000;color:#fff;padding:6px 8px 5px}
+.badge.fsb{top:6px;left:6px;font-size:9px;letter-spacing:.12em;padding:4px 6px 3px;background:rgba(0,0,0,.82)}
 .cap{display:grid;grid-template-columns:auto minmax(0,1fr);align-content:start;align-items:baseline;column-gap:8px;row-gap:3px;height:46px;padding-top:8px;flex:none}
 .cap .nm{font-size:13px;line-height:1.15;font-weight:800;font-stretch:75%;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cap .ct{grid-column:2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -160,7 +161,7 @@ dialog[open],.zm{animation:none}
 
 <main class="app" id="app">
   <div class="bc">
-    <div class="bt"><span class="lab">Kollektion 01</span><span class="lab mut">19 styk</span></div>
+    <div class="bt"><span class="lab">Kollektion 01</span><span class="lab mut">22 styk</span></div>
     <h1><span class="sr">SENSE ARCHIVES</span>
       <svg class="wm wm2" viewBox="0 0 5503 1661" aria-hidden="true"><use href="#wm2"/></svg>
       <svg class="wm wm1" viewBox="0 0 9611 834" aria-hidden="true"><use href="#wm1"/></svg></h1>
@@ -201,7 +202,7 @@ dialog[open],.zm{animation:none}
 
 <script>
 {
-const IMG = {"tee-1312-1":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"tee-rrr-1":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"tee-corner-1":{"bg":"#aaaaaa","src_bg":"#aaaaa9","w":2500,"h":2500},"tee-seen-1":{"bg":"#aaaaaa","src_bg":"#aaaaa9","w":2500,"h":2500},"tee-wellpaid-1":{"bg":"#aaaaaa","src_bg":"#aaaaa9","w":2500,"h":2500},"grinder-1":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"grinder-2":{"bg":"#e0e0e0","src_bg":"#e0e0e0","w":1792,"h":2400},"grinder-3":{"bg":"#e1e1e1","src_bg":"#e1e1e1","w":1792,"h":2400},"grinder-4":{"bg":"#e0e0e0","src_bg":"#e0e0e0","w":1792,"h":2400},"lighter-1":{"bg":"#fefefe","src_bg":"#fefefe","w":1792,"h":2400},"tray-1":{"bg":"#f8f8f8","src_bg":"#f7f8f7","w":1792,"h":2400},"trio-1":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"trio-2":{"bg":"#f7f7f7","src_bg":"#f7f7f7","w":1792,"h":2400},"trio-3":{"bg":"#f7f7f7","src_bg":"#f7f7f7","w":1792,"h":2400},"trio-4":{"bg":"#f7f7f7","src_bg":"#f7f7f7","w":1792,"h":2400},"trio-5":{"bg":"#f7f7f7","src_bg":"#f7f7f7","w":1792,"h":2400},"trio-6":{"bg":"#f7f7f7","src_bg":"#f7f7f7","w":1792,"h":2400},"trio-7":{"bg":"#f7f7f7","src_bg":"#f7f7f7","w":1792,"h":2400},"stickers-1":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"booklet-1":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"booklet-2":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"tee-1312-2":{"bg":"#aaaaaa","src_bg":"#aaaaa9","w":2500,"h":2500},"tee-rrr-2":{"bg":"#aaaaaa","src_bg":"#aaaaa9","w":2500,"h":2500},"trap-tee-1":{"bg":"#ffffff","src_bg":"#ffffff","w":2500,"h":2500},"trap-hoodie-1":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"trap-hoodie-grey":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"trap-hoodie-orange":{"bg":"#fefefe","src_bg":"#ffffff","w":1792,"h":2400},"trap-hoodie-red":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"trap-hoodie-lilac":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"jeans-1":{"bg":"#ffffff","src_bg":"#ffffff","w":2805,"h":3419},"jeans-2":{"bg":"#ffffff","src_bg":"#ffffff","w":2805,"h":3419},"trio-flise":{"bg":"#ffffff","src_bg":"#ffffff","w":2400,"h":1500},"stickers-flise":{"bg":"#ffffff","src_bg":"#ffffff","w":2400,"h":1500}};
+const IMG = {"tee-1312-1":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"tee-rrr-1":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"tee-corner-1":{"bg":"#aaaaaa","src_bg":"#aaaaa9","w":2500,"h":2500},"tee-seen-1":{"bg":"#aaaaaa","src_bg":"#aaaaa9","w":2500,"h":2500},"tee-wellpaid-1":{"bg":"#aaaaaa","src_bg":"#aaaaa9","w":2500,"h":2500},"grinder-1":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"grinder-2":{"bg":"#e0e0e0","src_bg":"#e0e0e0","w":1792,"h":2400},"grinder-3":{"bg":"#e1e1e1","src_bg":"#e1e1e1","w":1792,"h":2400},"grinder-4":{"bg":"#e0e0e0","src_bg":"#e0e0e0","w":1792,"h":2400},"lighter-1":{"bg":"#fefefe","src_bg":"#fefefe","w":1792,"h":2400},"tray-1":{"bg":"#f8f8f8","src_bg":"#f7f8f7","w":1792,"h":2400},"trio-1":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"trio-2":{"bg":"#f7f7f7","src_bg":"#f7f7f7","w":1792,"h":2400},"trio-3":{"bg":"#f7f7f7","src_bg":"#f7f7f7","w":1792,"h":2400},"trio-4":{"bg":"#f7f7f7","src_bg":"#f7f7f7","w":1792,"h":2400},"trio-5":{"bg":"#f7f7f7","src_bg":"#f7f7f7","w":1792,"h":2400},"trio-6":{"bg":"#f7f7f7","src_bg":"#f7f7f7","w":1792,"h":2400},"trio-7":{"bg":"#f7f7f7","src_bg":"#f7f7f7","w":1792,"h":2400},"stickers-1":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"booklet-1":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"booklet-2":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"tee-1312-2":{"bg":"#aaaaaa","src_bg":"#aaaaa9","w":2500,"h":2500},"tee-rrr-2":{"bg":"#aaaaaa","src_bg":"#aaaaa9","w":2500,"h":2500},"trap-tee-1":{"bg":"#ffffff","src_bg":"#ffffff","w":2500,"h":2500},"trap-hoodie-1":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"trap-hoodie-grey":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"trap-hoodie-orange":{"bg":"#fefefe","src_bg":"#ffffff","w":1792,"h":2400},"trap-hoodie-red":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"trap-hoodie-lilac":{"bg":"#ffffff","src_bg":"#ffffff","w":1792,"h":2400},"jeans-1":{"bg":"#ffffff","src_bg":"#ffffff","w":2805,"h":3419},"jeans-2":{"bg":"#ffffff","src_bg":"#ffffff","w":2805,"h":3419},"trio-flise":{"bg":"#ffffff","src_bg":"#ffffff","w":2400,"h":1500},"stickers-flise":{"bg":"#ffffff","src_bg":"#ffffff","w":2400,"h":1500},"tee-maskot-1":{"bg":"#aaaaaa","src_bg":"#aaaaa9","w":2500,"h":2500},"hoodie-1312-1":{"bg":"#ffffff","src_bg":"#ffffff","w":2500,"h":2500},"tee-maskot-2":{"bg":"#ffffff","src_bg":"#ffffff","w":2500,"h":2500}};
 const P = [
  {n:'01',id:'tee-1312-1',name:"1312 TEE",c:'sort',sub:'Sort / hvidt print',ds:'Tee med frontprint.',sp:[['Farve',['Sort']]],im:[['tee-1312-1','',"1312 TEE i sort med hvidt frontprint, set forfra"]]},
  {n:'02',id:'tee-1312-2',name:"1312 TEE",c:'hvid',sub:'Hvid / sort print',ds:'Tee med frontprint.',sp:[['Farve',['Hvid']]],im:[['tee-1312-2','',"1312 TEE i hvid med sort frontprint, set forfra"]]},
@@ -221,7 +222,10 @@ const P = [
  {n:'16',id:'tray-1',name:'MIXER BAKKE',sub:'Sort / hvidt print',ds:'Bakke med print.',sp:[],im:[['tray-1','','Sort mixer bakke med hvidt print af et hus omgivet af maskotter']]},
  {n:'17',id:'trio-1',t:'trio-flise',name:'PAPER-TRIO',sub:'Sort / hvid',ds:'Tre papirvarer. Disk-displays i karton.',sp:[['Indhold',['Hemp Rolling Paper King Size Slim','Conical Filter Tips 32 pcs','Paper & Filter Combo Booklet']],['Display, mål',['Rolling Paper: ca. 113 × 125 × 58 mm','Filter Tips: ca. 78 × 100 × 87 mm','Combo Booklet: ca. 114 × 117 × 68,5 mm','(B × D × H)']]],im:[['trio-1','Paper-trio','Rolling paper, combo booklet og filter tips i sort og hvid'],['trio-2','Rolling Paper Display, lukket','Disk-display til rolling paper, lukket'],['trio-3','Rolling Paper Display, åbent','Disk-display til rolling paper med låget oppe'],['trio-4','Filter Tips Display, lukket','Disk-display til filter tips, lukket'],['trio-5','Filter Tips Display, åbent','Disk-display til filter tips med låget oppe'],['trio-6','Combo Booklet Display, lukket','Disk-display til combo booklet, lukket'],['trio-7','Combo Booklet Display, åbent','Disk-display til combo booklet med låget oppe']]},
  {n:'18',id:'stickers-1',t:'stickers-flise',name:'STICKER-PAKKE',sub:'Sort / hvid',ds:'7 stickers.',sp:[['Indhold',['Race Flag','Trap House','Da Vinci','SA 2.0','1312','Real Recognize Real','Piggy Back']]],im:[['stickers-1','','Syv stickers i sort og hvid lagt ud på hvid baggrund']]},
- {n:'19',id:'booklet-1',name:'COMBO BOOKLET',sub:'Sort / hvid',soon:1,ds:'Paper & Filter Combo Booklet.',sp:[['Indhold',['Rolling paper','Filter tips','Mixing tray']]],ref:'Ref. S0147',im:[['booklet-1','','Combo booklet i sort og hvid, åbnet og set på skrå'],['booklet-2','Lukket','Combo booklet lukket, set på skrå']]}
+ {n:'19',id:'booklet-1',name:'COMBO BOOKLET',sub:'Sort / hvid',soon:1,ds:'Paper & Filter Combo Booklet.',sp:[['Indhold',['Rolling paper','Filter tips','Mixing tray']]],ref:'Ref. S0147',im:[['booklet-1','','Combo booklet i sort og hvid, åbnet og set på skrå'],['booklet-2','Lukket','Combo booklet lukket, set på skrå']]},
+ {n:'20',id:'tee-maskot-1',fs:1,toj:1,name:"PIGGY BACK TEE",c:'hvid',sub:'Hvid / sort line-art',ds:'Tee med frontprint.',sp:[['Farve',['Hvid']]],im:[['tee-maskot-1','',"Hvid tee med sort line-art af to maskotter, den ene med en spraydåse, set forfra"]]},
+ {n:'21',id:'hoodie-1312-1',fs:1,toj:1,name:'1312 HOODIE',c:'sort',sub:'Sort / hvidt print',ds:'Hoodie med frontprint.',sp:[['Farve',['Sort']]],im:[['hoodie-1312-1','',"1312 HOODIE i sort med hvidt frontprint, set forfra"]]},
+ {n:'22',id:'tee-maskot-2',fs:1,toj:1,name:"PIGGY BACK TEE",c:'sort',sub:'Sort / hvidt print',ds:'Tee med frontprint.',sp:[['Farve',['Sort']]],im:[['tee-maskot-2','',"Sort tee med hvidt print af to maskotter, den ene med en spraydåse, set forfra"]]}
 ];
 window.__FC = {P, get cur(){ return cur_p }}; const byN = Object.fromEntries(P.map(p => [p.n, p]));
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -232,14 +236,14 @@ const img = (k, alt, sizes, cls = '', eager = false) => {
 };
 const BOX = {'jeans-1':[0.26, 0.15, 0.76, 0.9],'jeans-2':[0.25, 0.15, 0.76, 0.9],'trap-hoodie-grey':[0.16, 0.16, 0.86, 0.84],'trap-hoodie-orange':[0.16, 0.17, 0.86, 0.84],'trap-hoodie-red':[0.16, 0.17, 0.86, 0.84],'trap-hoodie-lilac':[0.16, 0.16, 0.86, 0.84],'trap-tee-1':[0.07, 0.18, 0.93, 0.82],'trap-hoodie-1':[0.16, 0.17, 0.86, 0.84],'tee-1312-1':[.07,.27,.93,.74],'tee-1312-2':[.08,.19,.95,.86],'tee-rrr-2':[.08,.19,.95,.86],'tee-rrr-1':[.07,.27,.93,.74],'tee-corner-1':[.08,.19,.95,.85],'tee-seen-1':[.08,.19,.95,.85],'tee-wellpaid-1':[.08,.19,.95,.85],
  'grinder-1':[.17,.27,.83,.73],'grinder-2':[.03,.32,.84,.76],'lighter-1':[.33,.15,.83,.90],'tray-1':[.10,.26,.93,.77],'trio-1':[.07,.08,.92,.96],'trio-2':[.06,.23,.94,.76],
- 'stickers-1':[.05,.07,.93,.93],'booklet-1':[.06,.36,.80,.69],'booklet-2':[.06,.26,1,.69],'trio-flise':[.025,.096,.975,.904],'stickers-flise':[.025,.147,.975,.853]};
+ 'stickers-1':[.05,.07,.93,.93],'booklet-1':[.06,.36,.80,.69],'booklet-2':[.06,.26,1,.69],'trio-flise':[.025,.096,.975,.904],'stickers-flise':[.025,.147,.975,.853],'tee-maskot-1':[.08,.19,.95,.85],'hoodie-1312-1':[.16,.06,.86,.94],'tee-maskot-2':[0.07,0.18,0.93,0.82]};
 const TILES = P.map(p => [p.n, ['13', '14', '17', '19'].includes(p.n) ? 1 : 0]); // [produkt, hover-indeks i p.im]
 const SZ = '(max-width:599px) 60vw, (max-width:899px) 45vw, 34vw';
 const layer = (m, cls) => { const k = m[0], d = IMG[k], b = BOX[k];
   const v = b ? `--fit:.9;--bw:${(b[2]-b[0]).toFixed(3)};--bh:${(b[3]-b[1]).toFixed(3)};--cx:${((b[0]+b[2])/2).toFixed(3)};--cy:${((b[1]+b[3])/2).toFixed(3)}` : '--fit:1;--bw:1;--bh:1;--cx:.5;--cy:.5';
   return `<span class="ly${cls}" style="background:${d.bg};--ar:${(d.w/d.h).toFixed(4)};${v}">${img(k, m[2], SZ, '', !cls)}</span>`; };
 document.getElementById('app').insertAdjacentHTML('beforeend', TILES.map(([n, h], i) => { const p = byN[n];
-  return `<a class="tile" href="#produkt-${n}" data-p="${n}" data-i="0" style="--i:${i}"><div class="fr" style="background:${IMG[p.im[0][0]].bg}">${p.soon ? '<span class="badge lab">Coming soon</span>' : ''}${layer(p.t && !matchMedia("(max-width:599px)").matches ? [p.t, '', p.im[0][2]] : p.im[0], '')}${h ? layer(p.im[h], ' b') : ''}</div>
+  return `<a class="tile" href="#produkt-${n}" data-p="${n}" data-i="0" style="--i:${i}"><div class="fr" style="background:${IMG[p.im[0][0]].bg}">${p.soon ? '<span class="badge lab">Coming soon</span>' : ''}${p.fs ? '<span class="badge lab fsb">Frederiks forslag</span>' : ''}${layer(p.t && !matchMedia("(max-width:599px)").matches ? [p.t, '', p.im[0][2]] : p.im[0], '')}${h ? layer(p.im[h], ' b') : ''}</div>
   <div class="cap"><span class="lab mut">${n}</span><span class="nm">${esc(p.name)}</span>${p.c ? `<span class="ct lab mut">${p.c}</span>` : p.im.length > 1 ? `<span class="ct lab mut">${p.im.length} billeder</span>` : ''}</div></a>`; }).join(''));
 
 const rm = matchMedia('(prefers-reduced-motion: reduce)');
@@ -264,12 +268,12 @@ const dlg = document.getElementById('dlg'), $ = id => document.getElementById(id
 const sl = $('d-sl'), th = $('d-th'), dt = $('d-dt'), zm = $('zm'), zi = $('zi');
 let cur_p = null, idx = 0, opener = null;
 const fill = p => {
-  $('d-no').textContent = p.n + ' / ' + P.length + ' · ' + (+p.n <= 13 ? 'Tøj' : 'Objekter');
+  $('d-no').textContent = p.n + ' / ' + P.length + ' · ' + (+p.n <= 13 || p.toj ? 'Tøj' : 'Objekter');
   $('d-nm').textContent = p.name; $('d-sb').textContent = p.sub; $('d-ds').textContent = p.ds;
   $('d-sp').innerHTML = p.sp.map(([k, v]) => `<dt class="lab mut">${esc(k)}</dt><dd>${v.map(x => `<span>${esc(x)}</span>`).join('')}</dd>`).join('');
   $('d-sp').hidden = !p.sp.length;
   $('d-st').textContent = p.soon ? 'Coming soon — design under udvikling' : 'Pris annonceres';
-  $('d-bd').hidden = !p.soon; $('d-rf').textContent = p.ref || ''; $('d-rf').hidden = !p.ref;
+  $('d-bd').hidden = !p.soon && !p.fs; $('d-bd').textContent = p.soon ? 'Coming soon' : 'Frederiks forslag'; $('d-rf').textContent = p.ref || ''; $('d-rf').hidden = !p.ref;
   const k = P.indexOf(p), pp = P[(k + P.length - 1) % P.length], np = P[(k + 1) % P.length];
   $('d-pp').querySelector('b').textContent = pp.n + ' ' + pp.name; $('d-pp').dataset.p = pp.n;
   $('d-np').querySelector('b').textContent = np.n + ' ' + np.name; $('d-np').dataset.p = np.n;
@@ -356,5 +360,5 @@ try { fromHash(); addEventListener('hashchange', fromHash); } catch (e) {}
 }
 </script>
 
-<script>window.FC_API="https://script.google.com/macros/s/AKfycbzso1e5bqBmQYJh0RCQF8iPksY0ikxqQHqlc8fmSg5gQNCcC3WE-5oze82cd1v-JHfV/exec"</script><script src="fc-feedback.js?v=26b89734"></script>
+<script>window.FC_API="https://script.google.com/macros/s/AKfycbzso1e5bqBmQYJh0RCQF8iPksY0ikxqQHqlc8fmSg5gQNCcC3WE-5oze82cd1v-JHfV/exec"</script><script src="fc-feedback.js?v=5fb32352"></script>
 </body></html>
