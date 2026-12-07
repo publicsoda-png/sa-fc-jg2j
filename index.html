@@ -61,7 +61,7 @@ img{display:block}
 /* cursor */
 #cur{position:fixed;left:0;top:0;z-index:70;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:#fff;color:#000;display:grid;place-items:center;font-size:11px;font-weight:700;letter-spacing:.14em;pointer-events:none;mix-blend-mode:difference;transform:translate3d(-200px,-200px,0) scale(0);transition:width .3s,height .3s}
 #cur.on{transform:translate3d(var(--x),var(--y),0) scale(1)}
-@media (pointer:fine){.tile{cursor:none}}
+.tile{cursor:pointer}
 
 /* dialog */
 dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#000;color:#fff;overflow:hidden}
@@ -253,14 +253,7 @@ document.documentElement.classList.add('js');
 
 /* cursor */
 const cur = document.getElementById('cur');
-if (fine.matches && !rm.matches) {
-  addEventListener('pointermove', e => {
-    cur.style.setProperty('--x', e.clientX + 'px'); cur.style.setProperty('--y', e.clientY + 'px');
-    const t = e.target.closest && e.target.closest('.tile');
-    cur.classList.toggle('on', !!t && !dlg.open);
-  }, {passive: true});
-  document.addEventListener('pointerleave', () => cur.classList.remove('on'));
-} else cur.remove();
+cur.remove(); /* normal mus (Frederik 07-12) */
 
 
 /* produkt-dialog */
