@@ -133,5 +133,19 @@
   "navn": "PIGGY BACK TEE",
   "farve": "sort",
   "forslag": "Frederik"
+ },
+ {
+  "n": "23",
+  "pid": "trap-tee-hvid",
+  "navn": "TRAPHOUSE TEE",
+  "farve": "hvid",
+  "forslag": "Frederik"
+ },
+ {
+  "n": "24",
+  "pid": "trap-tee-graa",
+  "navn": "TRAPHOUSE TEE",
+  "farve": "grå",
+  "forslag": "Frederik"
  }
 ]

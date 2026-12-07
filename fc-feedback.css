@@ -74,7 +74,8 @@
 #fb-mgl label{color:#fff;font-weight:800}
 #fb-mgl textarea{flex:1;min-height:0;width:100%;resize:none;background:#000;color:#fff;border:1px solid var(--line);border-radius:0;padding:8px 10px;font:400 13px/1.4 "Archivo","Helvetica Neue",Arial,sans-serif}
 #fb-mgl textarea:focus{outline:none;border-color:#fff}
-@media (min-width:600px){#fb-mgl{grid-column:-2/-1;grid-row:-2/-1}}
+@media (min-width:600px){#fb-mgl{grid-column:-4/-1;grid-row:-2/-1}}
+@media (min-width:900px) and (min-aspect-ratio:5/2){#fb-mgl{grid-column:-2/-1}}
 
 /* telefon */
 @media (max-width:599px){
