@@ -1,0 +1,83 @@
+/* feedback-lag til "final collection" (GH-siden). Kun sort/hvid, Archivo, ingen afrundede hjørner. */
+@media (min-width:600px){main.app#app{height:calc(100vh - 36px);height:calc(100svh - 36px)}}
+
+/* stemmeknapper i flisens billedtekst */
+.cap{position:relative}
+.vt{position:absolute;right:0;bottom:0;display:flex;gap:2px;z-index:3}
+.vt,.vt *{cursor:pointer}
+.app:has(.vt:hover) ~ #cur{opacity:0}
+.vt button{height:20px;min-width:18px;padding:0 4px;border:1px solid var(--line);background:#000;color:var(--muted);font-size:10px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;line-height:18px;display:inline-flex;align-items:center;justify-content:center;transition:border-color .2s,color .2s}
+.vt button:hover{border-color:#fff;color:#fff}
+.vt button[aria-pressed="true"]{background:#fff;color:#000;border-color:#fff}
+.vt .s{display:none}
+.vt .km{position:relative;padding:0 2px}
+.vt .km svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.2}
+.vt .km i,.fb-dot{position:absolute;top:2px;right:2px;width:5px;height:5px;background:#fff;display:none}
+.vt .km.on i{display:block}
+.vt .km.on{color:#fff;border-color:rgba(255,255,255,.5)}
+.cap .ct{padding-right:var(--vtw,112px)}
+.tile[data-v="nej"] .fr{opacity:.4}
+@media (max-width:1400px) and (min-width:600px){
+ .vt .l{display:none}.vt .s{display:inline}
+}
+
+/* dialog-blok */
+.fbk{margin:22px 0 0;padding:16px 0 0;border-top:1px solid var(--line)}
+.fbk .fbk-b{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0 14px}
+.fbk .fbk-b button{min-height:44px;border:1px solid var(--line);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;transition:border-color .2s}
+.fbk .fbk-b button:hover{border-color:#fff}
+.fbk .fbk-b button[aria-pressed="true"]{background:#fff;color:#000;border-color:#fff}
+.fbk label{display:block;margin-bottom:6px}
+.fbk textarea,#fb-all textarea{display:block;width:100%;resize:vertical;background:#000;color:#fff;border:1px solid var(--line);border-radius:0;padding:10px 12px;font:400 16px/1.45 "Archivo","Helvetica Neue",Arial,sans-serif}
+.fbk textarea:focus,#fb-all textarea:focus{outline:none;border-color:#fff}
+.fbk .fbk-s{margin:6px 0 0;min-height:1.5em}
+
+/* bundbjælke */
+#fb-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;height:calc(36px + env(safe-area-inset-bottom,0px));padding:0 var(--gutr) env(safe-area-inset-bottom,0px) var(--gut);background:#000;border-top:1px solid var(--line);display:flex;align-items:center;gap:14px;white-space:nowrap}
+#fb-bar button{height:24px;padding:0 10px;border:1px solid var(--line);position:relative;text-transform:inherit;letter-spacing:inherit;font-weight:inherit;font-size:inherit}
+#fb-bar button:hover{border-color:#fff}
+#fb-bar .who b{color:#fff;font-weight:700}
+#fb-bar .sp{flex:1}
+#fb-bar #fb-done{background:#fff;color:#000;border-color:#fff}
+#fb-bar #fb-done.dn{background:#000;color:#fff;border-color:var(--line)}
+#fb-st{overflow:hidden;text-overflow:ellipsis}
+#fb-st.err{color:#fff;font-weight:800}
+#fb-allb.on .fb-dot{display:block}
+#fb-msg{color:#fff;overflow:hidden;text-overflow:ellipsis}
+
+/* samlet kommentar */
+#fb-all{display:none}
+@media (min-width:600px){
+ #fb-all{position:fixed;right:var(--gutr);bottom:44px;z-index:51;width:min(440px,92vw);background:#000;border:1px solid #fff;padding:16px}
+ #fb-all.open{display:block}
+}
+#fb-all .hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+#fb-all .hd button{border:1px solid var(--line);height:28px;padding:0 10px}
+#fb-all .ft{margin:6px 0 0}
+
+/* hvem-vælger */
+#fb-who{position:fixed;inset:0;z-index:80;background:#000;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:24px;text-align:center}
+#fb-who[hidden]{display:none!important}
+#fb-who svg{width:min(560px,86vw);height:auto;aspect-ratio:9611/834;fill:#fff}
+#fb-who h2{margin:0;font-size:clamp(28px,4vw,48px);line-height:1;font-weight:900;font-stretch:75%;text-transform:uppercase}
+#fb-who .bs{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+#fb-who .bs button{min-width:180px;height:56px;border:1px solid #fff;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+#fb-who .bs button:hover,#fb-who .bs button:focus-visible{background:#fff;color:#000}
+#fb-who p{margin:0;max-width:40ch}
+
+/* telefon */
+@media (max-width:599px){
+ body{padding-bottom:calc(52px + env(safe-area-inset-bottom,0px))}
+ .cap{height:auto}
+ .vt{position:static;grid-column:1/-1;display:flex;gap:4px;margin-top:6px}
+ .vt button{flex:1;height:40px;font-size:10px;letter-spacing:.04em;padding:0 2px}
+ .vt .km{flex:0 0 36px}
+ .vt .km svg{width:16px;height:16px}
+ .cap .ct{padding-right:0}
+ #fb-bar{height:calc(48px + env(safe-area-inset-bottom,0px));gap:10px}
+ #fb-bar button{height:34px}
+ #fb-bar .who-l,#fb-cnt,#fb-allb,#fb-msg{display:none}
+ #fb-all{display:block;margin:8px var(--gutr) 16px var(--gut);padding:16px 0 0;border-top:1px solid var(--line)}
+ #fb-all .hd button{display:none}
+}
+@media (prefers-reduced-motion:reduce){.vt button,.fbk .fbk-b button{transition:none}}
